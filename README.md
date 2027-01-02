@@ -1,86 +1,131 @@
-<p align="center">
-  <a href="https://bhardwajjyash.vercel.app/">
-    <picture>
-      <source media="(max-width: 640px)" srcset="./assets/orbit-mobile.svg">
-      <img src="./assets/orbit.svg" width="100%" alt="Yash Bhardwaj · Software engineer in India · Full stack and computer vision · Visit my portfolio">
-    </picture>
+<!-- ============================================
+         YASH BHARDWAJ // SYSTEM INITIALIZATION
+============================================= -->
+
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:00B78A,50:00675F,100:075C82&text=YASH%20BHARDWAJ&fontSize=62&fontColor=E2FFF5&animation=fadeIn&stroke=00FFB2&strokeWidth=0.7">
+    <img width="100%" alt="Yash Bhardwaj" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:00EFA8,50:00AC8A,100:38BDF8&text=YASH%20BHARDWAJ&fontSize=62&fontColor=041218&animation=fadeIn&stroke=9FFFF1&strokeWidth=1.3">
+  </picture>
+
+  <br>
+
+  <samp>
+    <b>SOFTWARE ENGINEER</b>
+    &nbsp; / &nbsp; INDIA
+    &nbsp; / &nbsp; UTC +05:30
+  </samp>
+
+  <br>
+
+  <img width="640" alt="Animated introduction" src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=23&duration=2800&pause=1300&color=13BF9D&center=true&vCenter=true&width=640&height=48&lines=%3E+I+build+full-stack+web+apps.;%3E+I+teach+machines+to+see.;%3E+I+still+debug+with+console.log%28%29.">
+
+  <br>
+
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=bhardwajjyash&color=007F70&style=flat-square&label=PROFILE+VIEWS">
+  <a href="mailto:yashbhardwajj01@gmail.com">
+    <img alt="Open to collaborations" src="https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLABS-007F70?style=flat-square&labelColor=122430">
   </a>
-</p>
 
-<p align="center">
-  <a href="https://bhardwajjyash.vercel.app/"><img src="./assets/portfolio.svg" width="132" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/yash-bhardwaj-9235b231b"><img src="./assets/linkedin.svg" width="132" alt="LinkedIn"></a>
-  <a href="https://instagram.com/bhardwajj_yash"><img src="./assets/instagram.svg" width="132" alt="Instagram"></a>
-  <a href="mailto:yashbhardwajj01@gmail.com"><img src="./assets/email.svg" width="132" alt="Email Yash"></a>
-</p>
+  <br><br>
 
-I’m **Yash**. I build web apps and computer vision tools. My projects range from detecting cars on foggy roads to replaying missed deliveries for cricket fans who reconnect mid-match.
+  <samp>
+    <a href="https://linkedin.com/in/yash-bhardwaj-9235b231b">LinkedIn ↗</a>
+    &nbsp; · &nbsp;
+    <a href="https://instagram.com/bhardwajj_yash">Instagram ↗</a>
+    &nbsp; · &nbsp;
+    <a href="mailto:yashbhardwajj01@gmail.com">Email ↗</a>
+  </samp>
 
-I also built a [terminal portfolio](https://github.com/Bhardwajjyash/Terminal-Profile). Browse my projects and résumé with one command.
+</div>
+
+<!-- ============================================
+                  TERMINAL
+============================================= -->
+
+<h3 align="center">
+  <samp>01 &nbsp; / &nbsp; WHOAMI</samp>
+</h3>
+
+```js
+const yash = {
+  name: "Yash Bhardwaj",
+  focus: ["Full-stack development", "Computer vision"],
+  learning: ["Advanced machine learning", "System design"],
+  openTo: "Open-source collaboration",
+  funFact: "I think I'm funny. My compiler disagrees."
+};
+```
+
+<details>
+<summary><samp>Open my résumé in your terminal</samp></summary>
 
 ```bash
 npx bhardwajjyash
 ```
 
-## Selected work
+</details>
 
-<p>
-  <a href="https://github.com/Bhardwajjyash/foggy-vehicle-detection-">
-    <picture>
-      <source media="(max-width: 640px)" srcset="./assets/fog-mobile.svg">
-      <img src="./assets/fog.svg" width="100%" alt="Foggy Vehicle Detection — Find vehicles in foggy photos and videos with an adjustable confidence threshold. Python, YOLO, OpenCV and Streamlit. Open repository.">
-    </picture>
-  </a>
+<!-- ============================================
+                TECHNOLOGY STACK
+============================================= -->
+
+<h3 align="center">
+  <samp>02 &nbsp; / &nbsp; TOOLKIT</samp>
+</h3>
+
+<p align="center">
+  <img width="560" alt="Programming languages, frameworks and tools" src="https://skillicons.dev/icons?i=c,cpp,py,js,matlab,react,nextjs,nodejs,express,tailwind,pytorch,tensorflow,opencv,mongodb,postgres,docker,linux,git&perline=9&theme=dark">
 </p>
 
-<p>
-  <a href="https://github.com/Bhardwajjyash/krikbuzz-live">
-    <picture>
-      <source media="(max-width: 640px)" srcset="./assets/krikbuzz-mobile.svg">
-      <img src="./assets/krikbuzz.svg" width="100%" alt="Krikbuzz Live — Reconnect to a simulated T20 match and replay every ball you missed. Node.js, WebSockets and SQLite. Open repository.">
-    </picture>
-  </a>
+<details>
+<summary><samp>Explore the full stack</samp></summary>
+
+| Area | Technologies |
+| --- | --- |
+| Languages | C · C++ · Python · JavaScript · MATLAB |
+| Web | React · Next.js · Node.js · Express · Tailwind CSS |
+| AI & Vision | PyTorch · TensorFlow · OpenCV · YOLO · pandas · NumPy |
+| Data & DevOps | MongoDB · PostgreSQL · Docker · Linux · Git |
+
+</details>
+
+<!-- ============================================
+                GITHUB TELEMETRY
+============================================= -->
+
+<h3 align="center">
+  <samp>03 &nbsp; / &nbsp; GITHUB ACTIVITY</samp>
+</h3>
+
+<p align="center">
+  <img width="550" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Bhardwajjyash&hide_border=true&border_radius=14&background=0D171F&ring=15DFAC&fire=3FD8FF&currStreakNum=F2FFF9&currStreakLabel=4BFFD4&sideNums=F2FFF9&sideLabels=89EFE3&dates=99B8C8&stroke=264349">
 </p>
 
-<p>
-  <a href="https://github.com/Bhardwajjyash/RAG">
-    <picture>
-      <source media="(max-width: 640px)" srcset="./assets/rag-mobile.svg">
-      <img src="./assets/rag.svg" width="100%" alt="SimplyRAG — Ask questions about a PDF and see supporting passages. Python, LangGraph and Gradio. Open repository.">
-    </picture>
-  </a>
+<br>
+
+<!-- ANIMATED CONTRIBUTION SNAKE -->
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bhardwajjyash/Bhardwajjyash/output/github-contribution-grid-snake-dark.svg">
+    <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/Bhardwajjyash/Bhardwajjyash/output/github-contribution-grid-snake.svg">
+  </picture>
 </p>
 
-[Browse all repositories →](https://github.com/Bhardwajjyash?tab=repositories)
+<!-- ============================================
+                ESTABLISH CONNECTION
+============================================= -->
 
-## My toolkit
-
-<img src="./assets/code.svg" width="22" align="center" alt=""> **Languages**　`C` `C++` `Python` `JavaScript` `MATLAB`
-
-<img src="./assets/stack.svg" width="22" align="center" alt=""> **Web**　`React` `Next.js` `Node.js` `Express` `Tailwind CSS`
-
-<img src="./assets/vision.svg" width="22" align="center" alt=""> **AI & vision**　`PyTorch` `TensorFlow` `OpenCV` `YOLO` `pandas` `NumPy`
-
-<img src="./assets/tools.svg" width="22" align="center" alt=""> **Data & infrastructure**　`MongoDB` `PostgreSQL` `Docker` `Linux` `Git`
-
-## GitHub activity
-
-<p>
-  <a href="https://github.com/Bhardwajjyash?tab=overview#js-contribution-activity">
-    <picture>
-      <source media="(max-width: 640px)" srcset="./assets/activity-mobile.svg">
-      <img src="./assets/activity.svg" width="100%" alt="My GitHub contribution calendar, active days and longest streak over 365 days. Open my GitHub activity.">
-    </picture>
-  </a>
-</p>
-
-I’m studying **machine learning and systems design**. If you’re working on an open-source project in computer vision or real-time web apps, I’d love to hear about it.
-
-<p>
+<p align="center">
+  <samp>Have an idea for an open-source collaboration?</samp>
+  <br>
   <a href="mailto:yashbhardwajj01@gmail.com">
-    <picture>
-      <source media="(max-width: 640px)" srcset="./assets/contact-mobile.svg">
-      <img src="./assets/contact.svg" width="100%" alt="Email Yash Bhardwaj at yashbhardwajj01@gmail.com">
-    </picture>
+    <b>yashbhardwajj01@gmail.com</b>
   </a>
 </p>
+
+<!-- FOOTER -->
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=95&section=footer&color=0:00EFA8,50:00AC8A,100:38BDF8">
